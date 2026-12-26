@@ -1,0 +1,35 @@
+# -- Main Menu --
+# The main menu is displayed in the header at the top of the page.
+# Acceptable parameters are name, pageRef, page, url, title, weight.
+
+[[main]]
+  name = "포트폴리오"
+  pageRef = "projects"
+  weight = 10
+
+[[main]]
+  name = "TIL"
+  pageRef = "til"
+  weight = 20
+
+[[main]]
+  name = "블로그"
+  pageRef = "posts"
+  weight = 30
+
+# [[main]]
+#   name = "태그"
+#   pageRef = "tags"
+#   weight = 40
+
+# -- Footer Menu --
+
+# [[footer]]
+#   name = "Tags"
+#   pageRef = "tags"
+#   weight = 10
+
+# [[footer]]
+#   name = "Categories"
+#   pageRef = "categories"
+#   weight = 20
