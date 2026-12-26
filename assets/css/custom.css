@@ -1,0 +1,28 @@
+:root {
+  --font-sans: "NanumSquareNeo", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "D2Coding", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+/* 헤더 사이트 제목 굵게 */
+.main-menu > a {
+  font-weight: 800;
+}
+
+/* 나눔스퀘어 네오 밑줄 위치 보정 (글자 겹침·끊김 방지) */
+a,
+a:hover {
+  text-underline-offset: 0.3em;
+  text-decoration-skip-ink: none;
+}
+
+code,
+pre,
+kbd,
+samp,
+.font-mono {
+  font-family: var(--font-mono);
+}

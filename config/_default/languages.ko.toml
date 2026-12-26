@@ -2,7 +2,7 @@ disabled = false
 locale = "ko"
 label = "한국어"
 weight = 1
-title = "Daehan's Archive"
+title = "Stand Rapt in Awe"
 
 [params]
   displayName = "KO"
